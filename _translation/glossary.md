@@ -99,6 +99,12 @@
 | схема (мышления) агентов | flow ("thinking flow"), не scheme/schema |
 | агент-режиссёр | director agent |
 | очки здоровья | health points |
+| квант (квантованная модель) | quant |
+| т/с (токенов в секунду) | tok/s, при первом упоминании tokens per second |
+| видеопамять | VRAM |
+| видеокарта / карта | GPU / card, чередуется как в оригинале |
+| координатор / воркер (llama.cpp RPC) | coordinator / worker |
+| KV-кэш | KV cache |
 
 ## Программирование
 

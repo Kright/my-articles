@@ -2,7 +2,7 @@
 title: "Distributed Gemma 31B on two computers"
 author: Kright
 date: 2026-10-27
-updated: 2026-10-31
+last_modified_at: 2026-10-31
 ---
 
 *Updated 2026-10-31: the first version said MTP doesn't work over RPC. It does, one flag was missing.*

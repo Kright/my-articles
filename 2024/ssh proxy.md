@@ -1,3 +1,9 @@
+---
+title: "Ssh proxy"
+author: Kright
+date: 2024-08-02
+---
+
 Можно сделать прокси через ssh туннель.
 
 С опцией -R можно сделать reverse proxy.

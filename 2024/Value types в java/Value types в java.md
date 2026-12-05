@@ -1,3 +1,9 @@
+---
+title: "Value types в java"
+author: Kright
+date: 2024-12-30
+---
+
 TLDR: разобрался как запустить превью версию, но эффект на производительность пока что отрицательный.
 
 Здесь можно скачать early-access build: [https://jdk.java.net/valhalla/](https://jdk.java.net/valhalla/) и распаковать в любую папку.

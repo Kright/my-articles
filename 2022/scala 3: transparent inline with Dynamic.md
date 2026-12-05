@@ -1,3 +1,9 @@
+---
+title: "Scala 3: transparent inline with Dynamic"
+author: Kright
+date: 2022-01-01
+---
+
 # Scala 3: transparent inline with Dynamic
 
 ## динамическая типизация внутри статической

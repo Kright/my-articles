@@ -1,7 +1,7 @@
 ---
 title: "Распределённая Gemma 31B на двух компьютерах"
 author: Kright
-date: 2026-10-27
+date: 2026-10-28
 last_modified_at: 2026-10-31
 ---
 

@@ -1,3 +1,9 @@
+---
+title: "Макросы в Scala 3"
+author: Kright
+date: 2024-11-12
+---
+
 Заметка не полная, дописываю потихоньку.
 
 Документация Scala по макросам: [https://docs.scala-lang.org/scala3/guides/macros/macros.html](https://docs.scala-lang.org/scala3/guides/macros/macros.html)

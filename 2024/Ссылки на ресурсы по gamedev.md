@@ -1,3 +1,9 @@
+---
+title: "Ссылки на ресурсы по gamedev"
+author: Kright
+date: 2024-02-14
+---
+
 Список книг: [https://habr.com/ru/articles/792996/](https://habr.com/ru/articles/792996/)
 
 

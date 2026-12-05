@@ -1,3 +1,9 @@
+---
+title: "Создание загрузочной флешки с помощью Ventoy"
+author: Kright
+date: 2023-10-08
+---
+
 репозиторий: [https://github.com/ventoy/Ventoy](https://github.com/ventoy/Ventoy)
 
 ## Зачем:

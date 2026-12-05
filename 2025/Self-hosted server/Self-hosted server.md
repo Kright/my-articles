@@ -1,7 +1,7 @@
 ---
 title: "Self-hosted server"
 author: Kright
-date: 2025-05-12
+date: 2025-05-11
 ---
 
 Заметку буду дописывать со временем.

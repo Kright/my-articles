@@ -1,0 +1,59 @@
+name: Publish site
+
+# Собирает посты для https://kright.me из заметок и пушит их в Kright/kright.github.io,
+# дальше сайт публикует GitHub Pages.
+# Нужен секрет SITE_DEPLOY_KEY - приватная часть deploy key с правом записи в kright.github.io.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      # генератор ищет заметки в ../my-articles относительно каталога сайта
+      - name: Checkout articles
+        uses: actions/checkout@v7
+        with:
+          path: my-articles
+
+      - name: Checkout site
+        uses: actions/checkout@v7
+        with:
+          repository: Kright/kright.github.io
+          ref: master
+          ssh-key: ${{ secrets.SITE_DEPLOY_KEY }}
+          path: kright.github.io
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # версия закреплена: от транслитерации зависят адреса статей
+      - run: pip install python-slugify==8.0.4
+
+      - name: Generate posts
+        working-directory: kright.github.io
+        run: python _preprocessing_code/convert_articles_to_posts.py
+
+      - name: Commit and push
+        working-directory: kright.github.io
+        run: |
+          git add .
+          if git diff --cached --quiet; then
+            echo "Сайт уже соответствует заметкам, пушить нечего"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update $(date '+%Y-%m-%d')" -m "my-articles@${GITHUB_SHA}"
+          git push

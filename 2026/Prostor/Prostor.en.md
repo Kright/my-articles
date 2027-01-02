@@ -2,6 +2,7 @@
 title: "Prostor - a graphics engine for AI agents"
 author: Kright
 date: 2026-12-27
+last_modified_at: 2027-01-02
 tags: [prostor]
 image: /assets/images/2026/Prostor/islands.jpg
 ---
@@ -107,3 +108,24 @@ The math inside is geometric algebra from my library [KrightGameTools](https://g
 This is the very first version, the API will still change. The commands to run it and the list of what's not there yet are on [the engine's page](https://kright.me/en/prostor/), and new notes about it will show up there too.
 
 If something's missing or broken, write in the [issues](https://github.com/Kright/Prostor/issues).
+
+# 2027-01-02
+
+The first version had neither ready-made nature nor sound, now they're there. There's still no physics.
+
+What's new:
+
+- Nature: an island or mountains with woods, grass, stones and water can be made in one call. The grass bends in the wind and under the wheels
+- Roads with bridges, embankments and banked turns. The ground under a road levels itself
+- Sound. Engines, tires, a propeller and wind are computed on the fly, without recordings. Houses muffle the sound, a street and a tunnel answer with an echo, and with headphones you hear where it comes from
+- The car example now has a whole old town, and the windows light up as it gets dark
+
+![A drift on the square of the old town](img/drift.jpg)
+
+The engine can also draw any place on Earth from an OpenStreetMap map: houses, streets, trees, cars and people. This is still experimental. Here's Belgrade:
+
+![Belgrade from an OpenStreetMap map](img/city.jpg)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), heights: [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+How to run the flight over a city is on [the engine's page](https://kright.me/en/prostor/#try).
